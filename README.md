@@ -1,0 +1,2 @@
+# Ollama Tekdas
+Pertemuan Ollama 
